@@ -35,3 +35,5 @@ services:
             - MYSQL_PASSWORD=pointofsale
             - MYSQL_DB_NAME=ospos
             - MYSQL_HOST_NAME=mysql
+        env_file:
+            - .env.docker
